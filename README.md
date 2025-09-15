@@ -1,7 +1,7 @@
 # UR5 Moving Target Interception with MPC + LQR  
 
-This project demonstrates real-time interception of a moving target using a UR5 robotic arm.  
-The control stack integrates Model Predictive Control (MPC) for high-level trajectory planning and Linear Quadratic Regulator (LQR) for low-level joint control.  
+This project demonstrates **real-time interception of a moving target** using a **UR5 robotic arm**.  
+The control stack integrates **Model Predictive Control (MPC)** for predictive motion planning and **Linear Quadratic Regulator (LQR)** for stabilizing joint-level control.  
 
 ---
 
@@ -10,44 +10,35 @@ The control stack integrates Model Predictive Control (MPC) for high-level traje
 
 ---
 
-📌 Features
+## ✨ Features
+- **MPC** for predictive planning towards a dynamic target  
+- **LQR** for stabilizing joint-level control  
+- **Simulation** of real-time interception behavior  
 
-UR5 robot model (PyBullet/ROS compatible)
+---
 
-MPC for predictive planning towards a dynamic target
+## ⚙️ System Architecture
+- **Target Tracking**: Position of moving target updated each timestep  
+- **MPC Controller**: Computes optimal arm trajectory under constraints  
+- **LQR Controller**: Ensures stability and smooth execution of control inputs  
+- **Simulation**: Runs in [PyBullet / your sim framework]  
 
-LQR for stabilizing joint-level control
+---
 
-Simulation of real-time interception behavior
+## 🚀 Getting Started  
 
-⚙️ System Architecture
+### Prerequisites
+- Python 3.x  
+- CasADi  
+- PyBullet (if simulation)  
+- NumPy, SciPy  
 
-Target Tracking: Position of moving target is updated each timestep
-
-MPC Controller: Computes optimal arm trajectory under constraints
-
-LQR Controller: Ensures stability and smooth execution of control inputs
-
-Simulation: Runs in [PyBullet / your sim framework]
-
-🚀 Getting Started
-Prerequisites
-
-Python 3.x
-
-CasADi
-
-PyBullet (if simulation)
-
-NumPy, SciPy
-
-Installation
+### Installation
+```bash
 git clone https://github.com/<your-username>/ur5-mpc-lqr.git
 cd ur5-mpc-lqr
-pip install -r requirements.txt
 
-Run Demo
-python run_simulation.py
+
 
 📚 References
 
@@ -62,3 +53,6 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 📜 License
 
 MIT License
+
+
+
