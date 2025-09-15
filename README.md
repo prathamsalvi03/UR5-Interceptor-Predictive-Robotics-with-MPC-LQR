@@ -10,8 +10,55 @@ The control stack integrates Model Predictive Control (MPC) for high-level traje
 
 ---
 
-## 📌 Features
-- UR5 robot model (PyBullet/ROS compatible)  
-- MPC for predictive planning towards a dynamic target  
-- LQR for stabilizing joint-level control  
-- Simulation of real-time interception behavior  
+📌 Features
+
+UR5 robot model (PyBullet/ROS compatible)
+
+MPC for predictive planning towards a dynamic target
+
+LQR for stabilizing joint-level control
+
+Simulation of real-time interception behavior
+
+⚙️ System Architecture
+
+Target Tracking: Position of moving target is updated each timestep
+
+MPC Controller: Computes optimal arm trajectory under constraints
+
+LQR Controller: Ensures stability and smooth execution of control inputs
+
+Simulation: Runs in [PyBullet / your sim framework]
+
+🚀 Getting Started
+Prerequisites
+
+Python 3.x
+
+CasADi
+
+PyBullet (if simulation)
+
+NumPy, SciPy
+
+Installation
+git clone https://github.com/<your-username>/ur5-mpc-lqr.git
+cd ur5-mpc-lqr
+pip install -r requirements.txt
+
+Run Demo
+python run_simulation.py
+
+📚 References
+
+Model Predictive Control – Camacho & Bordons
+
+Linear Quadratic Regulator (LQR) – Control Systems literature
+
+🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss.
+
+📜 License
+
+MIT License
